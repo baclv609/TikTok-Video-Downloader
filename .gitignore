@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.mp4
+*.log
+.DS_Store
+.env
+screenshot_*.png
+tiktok_video_*.mp4
+
